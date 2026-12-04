@@ -1,0 +1,176 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[a4paper,margin=1.2cm,top=1.1cm,bottom=1.1cm]{geometry}
+\usepackage{xcolor}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{hyperref}
+\usepackage{microtype}
+\usepackage{setspace}
+\usepackage{ragged2e}
+\usepackage{fontawesome5}
+\usepackage{academicons}
+\usepackage{graphicx}
+\usepackage{multicol} 
+
+\definecolor{navy}{HTML}{17365D}
+\definecolor{graytext}{HTML}{555555}
+\hypersetup{
+  colorlinks=true,
+  urlcolor=navy,
+  linkcolor=navy,
+  pdfauthor={Mostafa Moslempoor},
+  pdftitle={Academic CV - Mostafa Moslempoor}
+}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{1pt}
+\setstretch{0.97}
+\setlist[itemize]{leftmargin=1.1em, itemsep=0pt, topsep=1pt, parsep=0pt}
+\titleformat{\section}{\large\bfseries\color{navy}}{}{0pt}{}[\vspace{-2pt}\titlerule]
+\titlespacing*{\section}{0pt}{5pt}{3pt}
+\newcommand{\entry}[2]{\textbf{#1}\hfill {\color{graytext}#2}\\}
+\newcommand{\pub}[3][]{\item \if\relax\detokenize{#1}\relax #2\else\href{#1}{#2}\fi. \textit{#3}}
+
+\begin{document}
+
+\begin{center}
+\begin{minipage}[c]{0.82\textwidth}
+  \centering
+  {\LARGE\bfseries\color{navy} Mostafa Moslempoor}\\[4pt]
+  \small 
+  Isfahan, Iran \;|\; \textcolor{navy}{\faEnvelope}\;\href{mailto:Mostafa.moslempoor@gmail.com}{Mostafa.moslempoor@gmail.com}
+  \;|\; \textcolor{navy}{\faPhone}\;+98 916 631 8757\\[6pt]
+  \LARGE
+  \href{https://www.linkedin.com/in/mostafa-moslempoor-081ba623a/}{\textcolor{navy}{\faLinkedin}}\hspace{10pt}
+  \href{https://scholar.google.com/citations?user=Fyn2KFEAAAAJ}{\textcolor{navy}{\aiGoogleScholar}}\hspace{10pt}
+  \href{https://www.researchgate.net/profile/Mostafa-Moslempoor}{\textcolor{navy}{\aiResearchGate}}\hspace{10pt}
+  \href{https://orcid.org/0009-0004-1561-3149}{\textcolor{navy}{\aiOrcid}}
+\end{minipage}
+\hfill
+\begin{minipage}[c]{0.14\textwidth}
+  \raggedleft
+  \includegraphics[width=\linewidth,height=3cm,keepaspectratio]{Main.jpg}
+\end{minipage}
+\end{center}
+\vspace{-6pt} 
+
+\section{Research Profile}
+Chemistry researcher (M.Sc.) with over two years of dedicated experience in environmental research, sustainability assessment, and industrial R\&D. Although my academic background is in Organic Chemistry, I have actively pivoted my research toward environmental sustainability, working on wastewater treatment, waste management, and Life Cycle Assessment (LCA) projects at the Environmental Research Institute. I have also drafted national environmental and chemical standards. I am highly motivated to apply my chemical intuition—specifically my understanding of material flows and lab-scale processes—to develop robust, prospective LCA methods for medical devices. I aim to contribute to the Implant-to-Market project by learning and applying methods to quantify toxicity, water use, and environmental impacts from the earliest design phases.
+
+\section{Research Interests}
+\begin{itemize}
+  \item Life Cycle Assessment (LCA) and Environmental Impact Assessment
+  \item Prospective LCA for Emerging Technologies and Medical Devices
+  \item Toxicity, Water Use, and Ecosystem Impact Quantification
+  \item Sustainable Materials and Circular Economy
+\end{itemize}
+
+\section{Research and Technical Experience}
+\entry{Environmental Project Collaborator, Environmental Research Institute, University of Isfahan}{2024 -- 2025}
+Contributed to interdisciplinary environmental projects, focusing on sustainability and impact assessment:
+\begin{itemize}
+    \item Conducted \textbf{Life Cycle Assessments (LCA)} for industrial products and developed waste management strategies.
+    \item Contributed to feasibility studies for wastewater treatment and environmental remediation.
+\end{itemize}
+
+\entry{Drafter of National Environmental Standards, Iranian National Standards Organization}{2024}
+Drafted and revised national standards focusing on environmental management, chemical analysis, and material safety. The specific standards include:
+\begin{multicols}{2}
+\begin{itemize}
+    \item \textbf{Environmental Management:} Principles and framework for social life cycle assessment.
+    \item Recycled Plastics Standard.
+    \item Alkyd resin primer products.
+    \item Flash and fire point measurement (Cleveland open cup).
+    \item Anhydrous sodium sulfate (industrial) specs and test methods.
+    \item Anti-rust paint for metal surfaces.
+    \item Amendment 1 to Standard 289 (Polyvinyl acetate paints).
+\end{itemize}
+\end{multicols}
+
+\entry{Research and Development Specialist, Sanjesh Gostar Sanat Sepahan Co., Isfahan}{Jul 2024 -- Jan 2025}
+Designed and optimised industrial R\&D projects focusing on environmental remediation and material efficiency:
+\begin{itemize}
+  \item Developed physical and chemical treatment methods for power-plant control oil.
+  \item Formulated cleaning solutions for environmental and industrial contamination (Yazd Regional Electric Company).
+  \item Developed a magnesium-selective adsorbent for recovery from brines (water use optimization).
+\end{itemize}
+
+\entry{Researcher \& Research Group Mentor, University of Isfahan}{2023 -- 2025}
+Conducted applied research, mentored junior researchers in experimental design, and evaluated technical patents as a Patent Reviewer for the Iranian IP Organization.
+
+\section{Technical Skills}
+\textbf{Environmental \& Sustainability Assessment:} Life Cycle Assessment (LCA) methodology; waste management; water treatment feasibility; environmental standards drafting (ISO 14001).\\
+\textbf{Quantitative Research \& AI:} \textbf{Instructor of Artificial Intelligence (AI)} for academic staff; strong foundation in data interpretation and eager to advance R/Python programming skills for LCA modeling.\\
+\textbf{Chemical Synthesis \& Lab-Scale Tech:} Multi-step organic synthesis; solution processing; understanding of material/energy flows at lab scale. Analytical: NMR, GC/HPLC, UV-Vis, DSC/TGA.
+
+\section{Publications}
+\textbf{Journal Articles}
+\begin{itemize}
+  \pub[https://doi.org/10.1016/j.cej.2024.157117]{Balancing Multiple Properties of Small Molecule Hole-Transporting Materials Towards Highly Efficient Perovskite QLEDs}{Chemical Engineering Journal, 2024.}
+  \pub[https://doi.org/10.1002/smll.202503777]{Quantum Dot-Based Electron-Transporting Materials for Perovskite Solar Cells}{Small, 2025.}
+  \pub[https://chemistry.semnan.ac.ir/article_8828_en.html]{Synthesis and Application of Organic Hole-Transporting Materials for Perovskite Solar Cells at Doped-Free Condition}{Applied Chemistry Today, 2024.}
+  \pub[https://doaj.org/article/5e496e2909ef456f9d802de3e6353e3a]{Electron-Transporting Materials Based on n-Type Polymers in Inverted Perovskite Solar Cells: A Review}{Iranian Journal of Polymer Science and Technology, 2023.}
+  \pub[https://sid.ir/paper/1160221/en]{Hole-Transporting Materials Based on p-Type Polymers in Invert Perovskite Solar Cells}{Iranian Journal of Polymer Science and Technology, 2023.}
+\end{itemize}
+
+\textbf{Book Chapters}
+\begin{itemize}
+  \pub[https://doi.org/10.1201/9781003594406-11]{Graphene in Solar Cells: Pushing the Efficiency Limits}{Taylor \& Francis, 2026.}
+  \pub[https://doi.org/10.1201/9781003594406-7]{Optical Properties of 2D Materials}{Taylor \& Francis, 2026.}
+  \pub[https://doi.org/10.1201/9781003506379-5]{Molecular Engineering Strategies for Flow Batteries}{Taylor \& Francis, 2026.}
+  \pub[https://doi.org/10.1201/9781003439448-6]{Molecular Orbital Delocalization and Stacking Effect on 2D Semiconducting Materials}{Taylor \& Francis, 2024.}
+  \pub[https://doi.org/10.1201/9781032697659-8]{Semiconducting Fibers for Optoelectronic Devices}{Taylor \& Francis, 2024.}
+  \pub[https://novapublishers.com/shop/advances-in-energy-research-volume-41/]{Carbazole Structure Application in Organic Light-Emitting Diodes and Perovskite Solar Cells}{Nova Science, 2024.}
+\end{itemize}
+
+\textbf{Conference Presentations}
+\begin{itemize}
+  \pub{Self-Assembled Monolayer-Based Hole-Transporting Materials for Inverted Perovskite Solar Cells}{11th Iranian Conf. on Renewable Energy, 2024.}
+  \pub{Perylene Diimide Molecules as Acceptor Materials in Organic Solar Cells}{11th Iranian Conf. on Renewable Energy, 2024.}
+  \pub{Triphenylamine and Carbazole as Hole-Transport Materials in Solid-State DSSCs}{11th Iranian Conf. on Renewable Energy, 2024.}
+  \pub{Synthesis of Low-Cost Semiconductor Based on Aniline and Anthraquinone}{29th Iranian Organic Chemistry Conf., 2024.}
+  \pub{Efficient Hole-Transporting Layer in Perovskite Quantum-Dot LEDs}{24th Iranian Physical Chemistry Conf., 2024.}
+  \pub{Low-Cost 3D Fluorene-Based Semiconductors in Perovskite Solar Cells}{12th National Conf. on Environment, 2024.}
+  \pub{Photovoltaic Parameters of a New Additive-Free Hole-Transporting Material}{Iranian Physics Conf., 2023.}
+  \pub{Synthesis of an Additive-Free Organic Hole-Transporting Material}{8th Annual Clean Energy Conf., 2023.}
+  \pub{Recycling waste via localized shredder method in the green steel supply chain}{Steel Symposium, 2024.}
+  \pub{Washing Solvent for Insulators of Power Lines and Posts}{1st National Conf. on Environmental Science, 2024.}
+\end{itemize}
+
+\textbf{Patent Applications}
+\begin{itemize}
+  \item Smart multilayer packaging container for pH-based detection of leakage in chemical/pharma containers (Under Review, 2024).
+  \item Depth-injection device for hydraulic injection of liquids into soil (2025).
+\end{itemize}
+
+\section{Professional Activities \& Awards}
+\textbf{Professional Memberships}
+\begin{itemize}
+  \item Member of the Core Group, \textbf{Iron and Steel Environment Association of Iran}.
+  \item Member, Waste Management Research Group, Environmental Research Institute, University of Isfahan.
+  \item Member, Iranian Chemical Society and Iranian Physical Society.
+\end{itemize}
+
+\textbf{Awards \& Honours}
+\begin{itemize}
+  \item Selected for the Ahmadi Roshan Plan, Iran's National Elites Foundation, 2025.
+  \item Top Student of the University of Isfahan and nominee for Top Student of Research Week, 2024.
+  \item First place, 2nd National Rahyshow Competition (Emulsifier for bitumen project), 2024.
+  \item Second place, 2nd National Rahneshan Competition (Synthesis of indigo pigment), 2021.
+\end{itemize}
+
+\section{Languages}
+Persian (native) \;|\; English (advanced) \;|\; Arabic (basic)
+
+\section{References}
+\begin{itemize}
+  \item Dr.\ Esmaeil Sheibani \;|\; \href{mailto:e.sheibani@sci.ui.ac.ir}{e.sheibani@sci.ui.ac.ir}
+  \item Prof.\ Bo Xu \;|\; \href{mailto:boxu@njust.edu.cn}{boxu@njust.edu.cn}
+\end{itemize}
+
+\end{document}
