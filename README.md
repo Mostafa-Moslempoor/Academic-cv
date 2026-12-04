@@ -1,18 +1,15 @@
-# Academic-CV
-Mostafa Moslempoor
+# Academic CV
 
+**Mostafa Moslempoor**  
 M.Sc. in Organic Chemistry | Researcher in Functional Materials
-
 
 This repository contains my academic curriculum vitae.
 
+## Files
 
-Files
+- [View CV (PDF)](CV.pdf)
+- [LaTeX Source](CV.tex)
 
-View CV (PDF)
-
-LaTeX Source
-
-Contact
+## Contact
 
 Email: mostafa.moslempoor@gmail.com
